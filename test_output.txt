@@ -1,0 +1,109 @@
+﻿mvn : WARNING: A terminally deprecated method in sun.misc.Unsafe has been 
+called
+At line:1 char:1
++ mvn test -Dtest=InsuranceTest 2>&1 | Out-File -FilePath test_output.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by 
+com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Program%20Files/apa
+che-maven-3.9.11-bin/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class 
+com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< org.example:AutomationProject >--------------------
+[INFO] Building AutomationProject 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ AutomationProject ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ AutomationProject ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 13 source files with javac [debug target 21] to target\classes
+[WARNING] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ AutomationProject ---
+[INFO] skip non existing resourceDirectory C:\Users\user1\Documents\∙≡· ·∙⌠σ ·δ≡σ· Θ≥∞Θ\ασΦσε÷ΘΣ\lesson4-yael-cohen\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ AutomationProject ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug target 21] to target\test-classes
+[WARNING] location of system modules is not set in conjunction with -source 21
+  not setting the location of system modules may lead to class files that cannot run on JDK 21
+    --release 21 is recommended instead of -source 21 -target 21 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ AutomationProject ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running InsuranceTest
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+⌠ß°╫ 09, 2026 7:08:30 PM org.openqa.selenium.devtools.CdpVersionFinder 
+findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+⌠ß°╫ 09, 2026 7:08:30 PM org.openqa.selenium.chromium.ChromiumDriver 
+lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need 
+to include a dependency on a specific version of the CDP using something 
+similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.25.0` where the 
+version ("v86") matches the version of the chromium-based browser you're using 
+and the version number of the artifact is the same as Selenium's.
+=== ∙∞ß 1: ≡ΘσσΦ ∞π≤ πεΘ ßΘΦστ ∞ασεΘ ===
+δσ·°· Σπ≤: πεΘ ßΘΦστ ∞ασεΘ
+=== ∙∞ß 2: δ≡Θ±Σ ∞ετ∙ßσ∩ τΘ∙σß πεΘ ßΘΦστ ===
+δσ·°· Σετ∙ßσ∩: τΘ∙σß πεΘ ßΘΦστ ≥ßσ° ≥÷εαΘ, ·∞εΘπ, ∙σΣΣ ßτσ⌡ ∞α°⌡ σεΘ ∙∞α ≥σßπ
+=== ÷≥π °α∙σ∩: εΘ∞σΘ ⌠°ΦΘφ ===
+·α°ΘΩ ∞ΘπΣ ≈ßσ≥: 01/01/2006 (ΓΘ∞ ~20 - ·∞εΘπ Θ∙ΘßΣ)
+≡ε÷ασ 3 ∙πσ· Φ≈±Φ
+πσ∞Γ ≥∞ ∙πΣ τΘ⌠σ∙: TopQuestions
+? ΣµΘ∩ ·α°ΘΩ ß∙πΣ ε±⌠° 3: 01/01/2006
+? ßτ° µδ° ßΣ÷∞τΣ
+=== ßπΘ≈Σ: ΣΓ≥Σ ∞÷≥π ∙≡Θ ===
+? ΣΓ≥≡σ ∞∙∞ß 2: ÷≥π ∙≡Θ
+α·Σ ≡ε÷α ß∙∞ß 2 ε·σΩ 3
+ΣΓ≥≡σ ∞∙∞ß 2: ? δ∩
+=== ÷≥π ∙≡Θ: ßτΘ°· ∞α ∞≡δσ· ===
+=== ετ⌠∙ α· °πΘσ '∞α' ∞≡δσ· ===
+≡ε÷α °πΘσ: ctl00_ctl43_g_642b1586_5c41_436a_a04c_e3b5ba94ba69_ctl00_InsuranceNotSachirWizard_rdb_GetNechut_1
+? °πΘσ '∞α' ∞≡δσ· ≡ßτ° ßΣ÷∞τΣ!
+=== ∞στ⌡ ≥∞ δ⌠·σ° Σε∙Ω ===
+? ∞τ⌡ ≥∞ Σε∙Ω
+=== ßπΘ≈Σ: ΣΓ≥Σ ∞∙∞ß ±Θσφ ===
+?? ∞α ≡ε÷α ∙∞ß ±Θσφ
+ΣΓ≥≡σ ∞∙∞ß ±Θσφ: ?? ∞α ßΦστ
+=== ßπΘ≈· ·σ÷ασ· ΣτΘ∙σß ===
+·σ÷αΣ ∙≡ε÷αΣ: ∙ΓΘαΣ ßαΘ·σ° ·σ÷ασ· - ∞α ≡ε÷αΣ Φß∞Σ
+πεΘ ßΘΦστ ∞ασεΘ (43): ?
+πεΘ ßΘΦστ ß°Θασ· (120): ?
+±Ω Σδ∞ (163): ?
+
+=== ±Θδσφ ·σ÷ασ· ===
+πεΘ ßΘΦστ ∞ασεΘ:  (÷⌠σΘ: 43 ∙"τ)
+πεΘ ßΘΦστ ß°Θασ·: ∞α ≡ε÷α (÷⌠σΘ: 120 ∙"τ)
+±Ω Σδ∞: ∙ΓΘαΣ ßαΘ·σ° ·σ÷ασ· - ∞α ≡ε÷αΣ Φß∞Σ (÷⌠σΘ: 163 ∙"τ)
+? ΣΦ±Φ ≥ß° ßΣ÷∞τΣ - Σ·σ÷ασ· ·σαεσ·!
+? ε∙ΘεΣ 6 Σσ∙∞εΣ - ·±°ΘΦ τΘ∙σß πεΘ ßΘΦστ ∞·∞εΘπ Θ∙ΘßΣ!
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 193.9 s -- in InsuranceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:21 min
+[INFO] Finished at: 2026-02-09T19:11:43+02:00
+[INFO] ------------------------------------------------------------------------
